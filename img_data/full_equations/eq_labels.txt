@@ -1,0 +1,1129 @@
+eq 0::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 1::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 2::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 3::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 4::  3 0 \times 2 9 x^{2 8} 
+eq 5::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 6::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 7::  $0=\frac{d^2 y}{dx^2}$ 
+eq 8::  e^{i \pi} + 1 = 0 
+eq 9::  $x_4 = -\sqrt{2}$ 
+eq 10::  $(2-1-1)$ 
+eq 11::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 12::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 13::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 14::  a + b + c + d + e 
+eq 15::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 16::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 17::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 18::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 19::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 20::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 21::  F_{n} = F_{n - 1} + F_{n - 2} 
+eq 22::  $((31 \div 52) - (21 \div 120)) \times 102 \geq 42$ 
+eq 23::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 24::  3 0 \times 2 9 x^{2 8} 
+eq 25::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 26::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 27::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 28::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 29::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 30::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 31::  $x^2+x+1 = 0$ 
+eq 32::  $\frac{n(n+1)}{2}+\frac{n(n-1)}{2}$ 
+eq 33::  $c = \sqrt{a^2+b^2-2ab\cos\gamma}$ 
+eq 34::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 35::  a + b + c + d + e 
+eq 36::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 37::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 38::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 39::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 40::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 41::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 42::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 43::  $x^{2} + 2x + 1 = 0$ 
+eq 44::  3 0 \times 2 9 x^{2 8} 
+eq 45::  a + b + c + d + e 
+eq 46::  $(x + 1) (8x^3 - 4x^2 - 4x + 1)=0$ 
+eq 47::  $a+c=b$ 
+eq 48::  $189 \pm 159 \times (50 \times 99)$ 
+eq 49::  x_{1} + x_{2} = x_{3} 
+eq 50::  \log_{2} 8 = 3 
+eq 51::  \sqrt{b^{2} - 4 a c} 
+eq 52::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 53::  x^{2} + y^{2} \lt 1 
+eq 54::  $7 \times 154 \neq -1362$ 
+eq 55::  \sqrt{b^{2} - 4 a c} 
+eq 56::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 57::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 58::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 59::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 60::  x^{2} + y^{2} \lt 1 
+eq 61::  $21-5\sqrt{21} + (15\sqrt{7}-21\sqrt{3})i$ 
+eq 62::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 63::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 64::  a + b + c + d + e 
+eq 65::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 66::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 67::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 68::  e^{i \pi} + 1 = 0 
+eq 69::  x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a} 
+eq 70::  x_{1} + x_{2} = x_{3} 
+eq 71::  $\frac1{n^{k+2}}$ 
+eq 72::  \int \left( 2^{x} - 3 e^{x} \right) d_{x} 
+eq 73::  $z^2 - 2z - 1 = 0$ 
+eq 74::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 75::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 76::  $(51 - 53 + 31) - ((186 \times 21) \times (161 \div 103)) \neq -8248$ 
+eq 77::  $(n-1)2^{n-4}$ 
+eq 78::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 79::  3 0 \times 2 9 x^{2 8} 
+eq 80::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 81::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 82::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 83::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 84::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 85::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 86::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 87::  e^{i \pi} + 1 = 0 
+eq 88::  $192 - 166 \neq 12$ 
+eq 89::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 90::  3 0 \times 2 9 x^{2 8} 
+eq 91::  $\sum_0^\infty \frac{1}{n^2}$ 
+eq 92::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 93::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 94::  $(x_1+y_1\sqrt{n})^k$ 
+eq 95::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 96::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 97::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 98::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 99::  $\cos(a+b)= \cos(a) \cos(b) -\sin(a) \sin(b)$ 
+eq 100::  \sqrt{b^{2} - 4 a c} 
+eq 101::  $\sqrt{1-z^2}$ 
+eq 102::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 103::  $x^3 = 18x + 35$ 
+eq 104::  $\sin (a - b) = \sin a \cos b - \cos a \sin b$ 
+eq 105::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 106::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 107::  x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a} 
+eq 108::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 109::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 110::  $146 \times (101 + 157 - 181) = 11242$ 
+eq 111::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 112::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 113::  3 0 \times 2 9 x^{2 8} 
+eq 114::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 115::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 116::  F_{n} = F_{n - 1} + F_{n - 2} 
+eq 117::  $x^2 - dy^2 =\pm 1$ 
+eq 118::  3 0 \times 2 9 x^{2 8} 
+eq 119::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 120::  $\frac{1}{10}$ 
+eq 121::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 122::  $c(0) = 1$ 
+eq 123::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 124::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 125::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 126::  $30 - 180 + 70 \neq 294$ 
+eq 127::  $102 + 72 \geq 173$ 
+eq 128::  $26 \pm (109 + 119 - 82) \div ((169 - 123) + (20 \div 175))$ 
+eq 129::  $b=a^2+c^2$ 
+eq 130::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 131::  x_{1} + x_{2} = x_{3} 
+eq 132::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 133::  $b_0=1$ 
+eq 134::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 135::  x_{1} + x_{2} = x_{3} 
+eq 136::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 137::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 138::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 139::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 140::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 141::  \log_{2} 8 = 3 
+eq 142::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 143::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 144::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 145::  $\frac{a^2}{b^2} = a^k$ 
+eq 146::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 147::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 148::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 149::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 150::  $n \log(n)$ 
+eq 151::  x_{1} + x_{2} = x_{3} 
+eq 152::  $32 \pm 12 \times 15$ 
+eq 153::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 154::  $ac=1$ 
+eq 155::  $n\times d$ 
+eq 156::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 157::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 158::  $120 - 14 - 107 \leq 213$ 
+eq 159::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 160::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 161::  $ax^{2} + 2bx + c = 0$ 
+eq 162::  \tan z = \frac{\sin z}{\cos z} 
+eq 163::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 164::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 165::  \tan z = \frac{\sin z}{\cos z} 
+eq 166::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 167::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 168::  x_{1} + x_{2} = x_{3} 
+eq 169::  \tan z = \frac{\sin z}{\cos z} 
+eq 170::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 171::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 172::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 173::  3 0 \times 2 9 x^{2 8} 
+eq 174::  $10^{-12}$ 
+eq 175::  $x^{-4}$ 
+eq 176::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 177::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 178::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 179::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 180::  e^{i \pi} + 1 = 0 
+eq 181::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 182::  \sqrt{b^{2} - 4 a c} 
+eq 183::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 184::  $\sin(- x) = -\sin(x)$ 
+eq 185::  \log_{2} 8 = 3 
+eq 186::  $\frac{\beta}{\alpha-1}$ 
+eq 187::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 188::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 189::  \sqrt{b^{2} - 4 a c} 
+eq 190::  x_{1} + x_{2} = x_{3} 
+eq 191::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 192::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 193::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 194::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 195::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 196::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 197::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 198::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 199::  $x^3 + 3x^2\sqrt{3} - 3x - \sqrt{3}$ 
+eq 200::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 201::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 202::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 203::  $1 \pm 20 - 173$ 
+eq 204::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 205::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 206::  $1 - 1 + 1 - 1 + \ldots$ 
+eq 207::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 208::  $\theta + \pi$ 
+eq 209::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 210::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 211::  3 0 \times 2 9 x^{2 8} 
+eq 212::  $76 \pm ((41 + 118) \times 124) \times 130$ 
+eq 213::  $n^3 = n^{\log_{2}8}$ 
+eq 214::  3 0 \times 2 9 x^{2 8} 
+eq 215::  $n^2 - n + 41$ 
+eq 216::  $ax + by + cz + d=0$ 
+eq 217::  a + b + c + d + e 
+eq 218::  $10^n - k$ 
+eq 219::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 220::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 221::  e^{i \pi} + 1 = 0 
+eq 222::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 223::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 224::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 225::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 226::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 227::  $((98 + 150) + (76 \div 16)) + ((97 \div 92) \times 151) \neq 326$ 
+eq 228::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 229::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 230::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 231::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 232::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 233::  x_{1} + x_{2} = x_{3} 
+eq 234::  x^{2} + y^{2} \lt 1 
+eq 235::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 236::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 237::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 238::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 239::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 240::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 241::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 242::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 243::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 244::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 245::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 246::  3 0 \times 2 9 x^{2 8} 
+eq 247::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 248::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 249::  $y(0) = \alpha_1$ 
+eq 250::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 251::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 252::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 253::  $\cos (a + b) = \cos a \cos b - \sin a \sin b$ 
+eq 254::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 255::  $4^2 = 2^4$ 
+eq 256::  $8y_{i+1}$ 
+eq 257::  $n \log_2 n$ 
+eq 258::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 259::  $y_1(x) = x^2$ 
+eq 260::  F_{n} = F_{n - 1} + F_{n - 2} 
+eq 261::  x_{1} + x_{2} = x_{3} 
+eq 262::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 263::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 264::  \sqrt{b^{2} - 4 a c} 
+eq 265::  $y^2=\frac{x^3}{2a-x}$ 
+eq 266::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 267::  $(z^2 + y_0 - a_0z - b_0)(z^2 + y_0 + a_0z + b_0) = 0$ 
+eq 268::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 269::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 270::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 271::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 272::  3 0 \times 2 9 x^{2 8} 
+eq 273::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 274::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 275::  x_{1} + x_{2} = x_{3} 
+eq 276::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 277::  a + b + c + d + e 
+eq 278::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 279::  e^{i \pi} + 1 = 0 
+eq 280::  $67 - 132 - 181 - 194 = -52$ 
+eq 281::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 282::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 283::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 284::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 285::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 286::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 287::  x_{1} + x_{2} = x_{3} 
+eq 288::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 289::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 290::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 291::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 292::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 293::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 294::  x^{2} + y^{2} \lt 1 
+eq 295::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 296::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 297::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 298::  \tan z = \frac{\sin z}{\cos z} 
+eq 299::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 300::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 301::  \tan z = \frac{\sin z}{\cos z} 
+eq 302::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 303::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 304::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 305::  $7 \pm (111 \div (28 + 23)) \times ((53 + 187) \times (179 \div 147))$ 
+eq 306::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 307::  $(72 \div 151) \div (10 \times 152) \leq 0$ 
+eq 308::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 309::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 310::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 311::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 312::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 313::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 314::  $126 - 48 = 78$ 
+eq 315::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 316::  $dx^3+(4e-c^2)x^2-2cdx-d^2 = 0$ 
+eq 317::  x_{1} + x_{2} = x_{3} 
+eq 318::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 319::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 320::  $\sqrt{2+\sqrt{2}}$ 
+eq 321::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 322::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 323::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 324::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 325::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 326::  a + b + c + d + e 
+eq 327::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 328::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 329::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 330::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 331::  $x^n=z$ 
+eq 332::  $\cos(4a) = 8\cos^4(a) - 8\cos^2(a) +1$ 
+eq 333::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 334::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 335::  $\frac{1}{500}$ 
+eq 336::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 337::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 338::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 339::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 340::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 341::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 342::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 343::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 344::  $3 = \sqrt{6+\sqrt{6+\sqrt{6+\sqrt{6+\ldots}}}}$ 
+eq 345::  $x^{\frac{1}{2} (1 + \frac{1}{2^2}) (1 + \frac{1}{2^4}) (1 + \frac{1}{2^8})}$ 
+eq 346::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 347::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 348::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 349::  3 0 \times 2 9 x^{2 8} 
+eq 350::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 351::  $37 \times 45 \geq 1664$ 
+eq 352::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 353::  $83 \pm ((179 \div 23) - (149 + 151)) \div 88$ 
+eq 354::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 355::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 356::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 357::  $-2x$ 
+eq 358::  \sqrt{b^{2} - 4 a c} 
+eq 359::  $x=\beta_{3}y_{3}+\ldots+\beta_{n+1}y_{n+1}$ 
+eq 360::  $58 + 4 \geq 61$ 
+eq 361::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 362::  x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a} 
+eq 363::  $6 = 2^1(2^2-1)$ 
+eq 364::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 365::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 366::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 367::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 368::  x^{2} + y^{2} \lt 1 
+eq 369::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 370::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 371::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 372::  $1 - (-1)^d$ 
+eq 373::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 374::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 375::  x_{1} + x_{2} = x_{3} 
+eq 376::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 377::  $a_2=-1$ 
+eq 378::  $z=0$ 
+eq 379::  $\theta = \frac {n \times 360} {60 \times 1000}$ 
+eq 380::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 381::  x_{1} + x_{2} = x_{3} 
+eq 382::  a + b + c + d + e 
+eq 383::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 384::  $78 \pm 5 \times 47$ 
+eq 385::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 386::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 387::  $2^5+2+1$ 
+eq 388::  a + b + c + d + e 
+eq 389::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 390::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 391::  $x^4 - 4x^3\sqrt{2} + 2x^2 + 4x\sqrt{2}+ 1$ 
+eq 392::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 393::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 394::  F_{n} = F_{n - 1} + F_{n - 2} 
+eq 395::  $b \neq 0$ 
+eq 396::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 397::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 398::  $2^{50}$ 
+eq 399::  $\frac{9}{5}$ 
+eq 400::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 401::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 402::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 403::  $\sqrt{5+2\sqrt{6} }$ 
+eq 404::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 405::  $\sin^2(x)$ 
+eq 406::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 407::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 408::  $100 \pm 15 \times 16$ 
+eq 409::  e^{i \pi} + 1 = 0 
+eq 410::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 411::  $\frac{1}{3}\frac{1}{3}\gamma$ 
+eq 412::  $((56 \times 52) \div 135) + (34 - (74 \times 92)) \geq -6752$ 
+eq 413::  $(2-1)$ 
+eq 414::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 415::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 416::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 417::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 418::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 419::  $0 \pm 52 \times (169 + 196 - 58)$ 
+eq 420::  $151 \pm 143 \div 97$ 
+eq 421::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 422::  a + b + c + d + e 
+eq 423::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 424::  F_{n} = F_{n - 1} + F_{n - 2} 
+eq 425::  $y(\phi)$ 
+eq 426::  $y+16=x$ 
+eq 427::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 428::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 429::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 430::  $14 \times 87 \neq -196$ 
+eq 431::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 432::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 433::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 434::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 435::  $12 \div 75 \geq 0$ 
+eq 436::  3 0 \times 2 9 x^{2 8} 
+eq 437::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 438::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 439::  \sqrt{b^{2} - 4 a c} 
+eq 440::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 441::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 442::  $2^{69}$ 
+eq 443::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 444::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 445::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 446::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 447::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 448::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 449::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 450::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 451::  $(a + b)^2 = a^2 + 2ab + b^2$ 
+eq 452::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 453::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 454::  $2^{18}$ 
+eq 455::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 456::  $2^{17}$ 
+eq 457::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 458::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 459::  \tan z = \frac{\sin z}{\cos z} 
+eq 460::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 461::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 462::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 463::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 464::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 465::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 466::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 467::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 468::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 469::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 470::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 471::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 472::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 473::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 474::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 475::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 476::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 477::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 478::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 479::  x_{1} + x_{2} = x_{3} 
+eq 480::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 481::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 482::  3 0 \times 2 9 x^{2 8} 
+eq 483::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 484::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 485::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 486::  3 0 \times 2 9 x^{2 8} 
+eq 487::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 488::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 489::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 490::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 491::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 492::  x_{1} + x_{2} = x_{3} 
+eq 493::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 494::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 495::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 496::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 497::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 498::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 499::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 500::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 501::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 502::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 503::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 504::  x_{1} + x_{2} = x_{3} 
+eq 505::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 506::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 507::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 508::  x_{1} + x_{2} = x_{3} 
+eq 509::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 510::  3 0 \times 2 9 x^{2 8} 
+eq 511::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 512::  3 0 \times 2 9 x^{2 8} 
+eq 513::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 514::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 515::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 516::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 517::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 518::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 519::  x_{1} + x_{2} = x_{3} 
+eq 520::  x_{1} + x_{2} = x_{3} 
+eq 521::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 522::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 523::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 524::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 525::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 526::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 527::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 528::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 529::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 530::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 531::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 532::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 533::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 534::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 535::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 536::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 537::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 538::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 539::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 540::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 541::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 542::  x_{1} + x_{2} = x_{3} 
+eq 543::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 544::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 545::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 546::  a + b + c + d + e 
+eq 547::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 548::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 549::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 550::  x_{1} + x_{2} = x_{3} 
+eq 551::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 552::  x_{1} + x_{2} = x_{3} 
+eq 553::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 554::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 555::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 556::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 557::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 558::  3 0 \times 2 9 x^{2 8} 
+eq 559::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 560::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 561::  a + b + c + d + e 
+eq 562::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 563::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 564::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 565::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 566::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 567::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 568::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 569::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 570::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 571::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 572::  a + b + c + d + e 
+eq 573::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 574::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 575::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 576::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 577::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 578::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 579::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 580::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 581::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 582::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 583::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 584::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 585::  x_{1} + x_{2} = x_{3} 
+eq 586::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 587::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 588::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 589::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 590::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 591::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 592::  x_{1} + x_{2} = x_{3} 
+eq 593::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 594::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 595::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 596::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 597::  x_{1} + x_{2} = x_{3} 
+eq 598::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 599::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 600::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 601::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 602::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 603::  3 0 \times 2 9 x^{2 8} 
+eq 604::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 605::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 606::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 607::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 608::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 609::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 610::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 611::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} a_{n} + \beta - 3 \beta 
+eq 612::  x_{1} + x_{2} = x_{3} 
+eq 613::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 614::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 615::  x_{1} + x_{2} = x_{3} 
+eq 616::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 617::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 618::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 619::  \sqrt{b^{2} - 4 a c} 
+eq 620::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 621::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 622::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 623::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 624::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 625::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 626::  a + b + c + d + e 
+eq 627::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 628::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 629::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 630::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 631::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 632::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 633::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 634::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 635::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 636::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 637::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 638::  3 0 \times 2 9 x^{2 8} 
+eq 639::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 640::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 641::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 642::  $ A \cdot ( B + C ) = A \cdot B + A \cdot C $ 
+eq 643::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 644::  3 0 \times 2 9 x^{2 8} 
+eq 645::  a + b + c + d + e 
+eq 646::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 647::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 648::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 649::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 650::  \sqrt{b^{2} - 4 a c} 
+eq 651::  \sqrt{b^{2} - 4 a c} 
+eq 652::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 653::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 654::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 655::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 656::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 657::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 658::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 659::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 660::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 661::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 662::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 663::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 664::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 665::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 666::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 667::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 668::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 669::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 670::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 671::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 672::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 673::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 674::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 675::  \sqrt{b^{2} - 4 a c} 
+eq 676::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 677::  3 0 \times 2 9 x^{2 8} 
+eq 678::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 679::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 680::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 681::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 682::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 683::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 684::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 685::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 686::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 687::  \lim_{x \rightarrow \frac{\pi}{2} + 0} \tan x = - \infty 
+eq 688::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 689::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 690::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 691::  x_{1} + x_{2} = x_{3} 
+eq 692::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 693::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 694::  a + b + c + d + e 
+eq 695::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 696::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 697::  a + b + c + d + e 
+eq 698::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 699::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 700::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 701::  \sqrt{b^{2} - 4 a c} 
+eq 702::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 703::  3 0 \times 2 9 x^{2 8} 
+eq 704::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 705::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 706::  x^{i + 2 j \times k^{3} - 2 \frac{j}{i}} 
+eq 707::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 708::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 709::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 710::  a + b + c + d + e 
+eq 711::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 712::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 713::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 714::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 715::  x_{1} - x_{2} + y_{1} - y_{2} + z_{1} - z_{2} 
+eq 716::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 717::  \sqrt{b^{2} - 4 a c} 
+eq 718::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 719::  \log_{2} 8 + \log_{3} 9 + \log_{4} 1 6 
+eq 720::  a + b + c + d + e 
+eq 721::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 722::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 723::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 724::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 725::  \sqrt{x - y - z + x^{2} + y^{2} + z^{2}} 
+eq 726::  x_{1} + x_{2} = x_{3} 
+eq 727::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 728::  a + b + c + d + e 
+eq 729::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 730::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 731::  \frac{\sin \theta + \cos \theta + \tan \theta}{x + y + z} 
+eq 732::  \sqrt{b^{2} - 4 a c} 
+eq 733::  \sqrt{b^{2} - 4 a c} 
+eq 734::  x_{1} + x_{2} = x_{3} 
+eq 735::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 736::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 737::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 738::  \sqrt{b^{2} - 4 a c} 
+eq 739::  \sqrt{b^{2} - 4 a c} 
+eq 740::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 741::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 742::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 743::  \frac{\tan \alpha - \tan \beta}{1 + \tan \alpha \tan \beta} 
+eq 744::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 745::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 746::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 747::  \sin x - \sin y - \sin \left( x - y \right) 
+eq 748::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 749::  1 + \frac{1}{1 !} + \frac{1}{2 !} + \frac{1}{3 !} + \frac{1}{4 !} 
+eq 750::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 751::  x_{1} + x_{2} = x_{3} 
+eq 752::  a + b + c + d + e 
+eq 753::  \left( x^{3} - x^{2} - x \right) \left( 2 x - 7 \right) 
+eq 754::  \sqrt{1 + \sqrt{2 + \sqrt{3 + \sqrt{4}}}} 
+eq 755::  a + b + c + d + e 
+eq 756::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 757::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 758::  3 0 \times 2 9 x^{2 8} 
+eq 759::  x_{1} + x_{2} = x_{3} 
+eq 760::  \sqrt{b^{2} - 4 a c} 
+eq 761::  3 0 \times 2 9 x^{2 8} 
+eq 762::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 763::  \sqrt{b^{2} - 4 a c} 
+eq 764::  \lim_{x \rightarrow - 1} \frac{x^{3} + 1}{x + 1} 
+eq 765::  x_{i} - x_{i + 1} + x_{i + 2} 
+eq 766::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 767::  \frac{\sin B + \sin C}{\cos B + \cos C} 
+eq 768::  \int \left( 2^{x} - 3 e^{x} \right) d x 
+eq 769::  a + b + c + d + e 
+eq 770::  \lim_{x \rightarrow \frac{1}{4}} \frac{1 - 4^{x - \frac{1}{4}}}{1 - 4 x} 
+eq 771::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 772::  \frac{2 \tan \alpha}{1 - \tan^{2} \alpha} 
+eq 773::  \alpha_{n + 1} - 3 \beta = \frac{2}{3} \alpha_{n} + \beta - 3 \beta 
+eq 774::  \frac{1}{a} F \left( a x + b \right) + C 
+eq 775::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 776::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 777::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 778::  F_{n} = F_{n - 1} + F_{n - 2} 
+eq 779::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 780::  $y(0) = \alpha_1$ 
+eq 781::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 782::  $-\frac{1}{\pi}$ 
+eq 783::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 784::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 785::  $\frac{1}{\log_a(b)}$ 
+eq 786::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 787::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 788::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 789::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 790::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 791::  $19 \times 7 \leq 133$ 
+eq 792::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 793::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 794::  x^{2} + y^{2} \lt 1 
+eq 795::  $\gamma = \pi-\alpha-\beta$ 
+eq 796::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 797::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 798::  $1 - 1 + 1 - 1 + \ldots$ 
+eq 799::  $ y = x p + \sqrt{ b^{2} + a^{2} p^{2} } $ 
+eq 800::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 801::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 802::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 803::  $(-a)^n = a^n$ 
+eq 804::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 805::  $x^2 + 2x\sqrt{2} + 1$ 
+eq 806::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 807::  $e^{X}e^{Y}$ 
+eq 808::  $89 \times ((155 \times 50) \div 132) \neq -1372$ 
+eq 809::  $ \lim_{n \rightarrow \infty} t_{3n} = \frac{1}{2} \log 2 $ 
+eq 810::  $\theta = \frac {n \times 360} {60 \times 1000}$ 
+eq 811::  x^{2} + y^{2} \lt 1 
+eq 812::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 813::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 814::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 815::  $\pi(e_1)$ 
+eq 816::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 817::  $1 - (-1)^d$ 
+eq 818::  e^{i \pi} + 1 = 0 
+eq 819::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 820::  \int_a^b \frac {\sqrt x} 2 d x 
+eq 821::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 822::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 823::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 824::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 825::  $ \log x(t) = \sum_{k=1}^{\infty} \frac{a_{k}}{k!} ( i t )^{ k } - \frac{1}{2} (\sum_{k=1}^{\infty} \frac{a_{k}}{k!} ( i t )^{ k } )^{2} + \frac{1}{3} (\sum_{k=1}^{\infty} \frac{a_{k}}{k!} ( i t )^{ k } )^{3} - \ldots $ 
+eq 826::  $146 \times (101 + 157 - 181) = 11242$ 
+eq 827::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 828::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 829::  $\exists k, x_k$ 
+eq 830::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 831::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 832::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 833::  $ x^{2} \frac{d^{2} y}{d x^{2}} - 3 x \frac{dy}{dx} + y =\frac{\log x \cdot \sin{\log x} + 1}{x} $ 
+eq 834::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 835::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 836::  $y = \frac { 1}{Y}$ 
+eq 837::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 838::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 839::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 840::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 841::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 842::  A = \sqrt {a + \frac 1 {\sqrt {a + \frac 1 {\sqrt a}}}} + \sqrt b 
+eq 843::  $24 / 125 = 0.19$ 
+eq 844::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 845::  \log_{2} 8 = 3 
+eq 846::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 847::  \int_a^b \frac {\sqrt x} 2 d x 
+eq 848::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 849::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 850::  $ \log z = \log r + i ( \theta + 2 n \pi ) $ 
+eq 851::  $67 - 132 - 181 - 194 = -52$ 
+eq 852::  $((56 \times 52) \div 135) + (34 - (74 \times 92)) \geq -6752$ 
+eq 853::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 854::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 855::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 856::  $\log_c(a - b) = \log_c(c^{(\log_ca - \log_cb)} - 1 )+ \log_cb$ 
+eq 857::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 858::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 859::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 860::  $42 - 85 - 18 \geq -25$ 
+eq 861::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 862::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 863::  e^{i \pi} + 1 = 0 
+eq 864::  $10^n - k$ 
+eq 865::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 866::  $\cos (a + b) = \cos a \cos b - \sin a \sin b$ 
+eq 867::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 868::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 869::  $r=\sqrt{\theta}$ 
+eq 870::  $dx^3+(4e-c^2)x^2-2cdx-d^2 = 0$ 
+eq 871::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 872::  $n\times d$ 
+eq 873::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 874::  $60 - 136 \geq -76$ 
+eq 875::  $y_1(x) = x^2$ 
+eq 876::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 877::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 878::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 879::  $\forall t \in (0,1)$ 
+eq 880::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 881::  $c^2 = (a-b)^2+2ab$ 
+eq 882::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 883::  $\frac{\beta}{\alpha-1}$ 
+eq 884::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 885::  $12 \div 75 \geq 0$ 
+eq 886::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 887::  $n_1+\ldots+n_j$ 
+eq 888::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 889::  $(x + 1) (8x^3 - 4x^2 - 4x + 1)=0$ 
+eq 890::  x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a} 
+eq 891::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 892::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 893::  x^{2} + y^{2} \lt 1 
+eq 894::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 895::  $m_1, m_2, m_3$ 
+eq 896::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 897::  $c(0) = 1$ 
+eq 898::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 899::  x^{2} + y^{2} \lt 1 
+eq 900::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 901::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 902::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 903::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 904::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 905::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 906::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 907::  $78 \pm 5 \times 47$ 
+eq 908::  A = \sqrt {a + \frac 1 {\sqrt {a + \frac 1 {\sqrt a}}}} + \sqrt b 
+eq 909::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 910::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 911::  $15 \div ((76 \div 10) + (199 - 89)) > 0$ 
+eq 912::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 913::  $3a + 2 \leq 5$ 
+eq 914::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 915::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 916::  A = \sqrt {a + \frac 1 {\sqrt {a + \frac 1 {\sqrt a}}}} + \sqrt b 
+eq 917::  $12 \pm ((29 \times 6) + 22) + ((47 \times 133) - (86 - 187))$ 
+eq 918::  $n \log(n)$ 
+eq 919::  $\cos(4a) = 8\cos^4(a) - 8\cos^2(a) +1$ 
+eq 920::  $b_0=1$ 
+eq 921::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 922::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 923::  A = \sqrt {a + \frac 1 {\sqrt {a + \frac 1 {\sqrt a}}}} + \sqrt b 
+eq 924::  $((26 \div 128) + 50) - (183 \div 29) \neq -6$ 
+eq 925::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 926::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 927::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 928::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 929::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 930::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 931::  $(x_1+y_1\sqrt{n})^k$ 
+eq 932::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 933::  $n = 0$ 
+eq 934::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 935::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 936::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 937::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 938::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 939::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 940::  $(47 \times 111) + 85 \geq 5301$ 
+eq 941::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 942::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 943::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 944::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 945::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 946::  $32 \pm 12 \times 15$ 
+eq 947::  \tan z = \frac{\sin z}{\cos z} 
+eq 948::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 949::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 950::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 951::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 952::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 953::  $\sqrt{1-z^2}$ 
+eq 954::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 955::  \log_{2} 8 = 3 
+eq 956::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 957::  $\cos(2x)=\cos^2(x)-\sin^2(x)$ 
+eq 958::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 959::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 960::  $94 + 74 + 6 + 138 > 21$ 
+eq 961::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 962::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 963::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 964::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 965::  $\sin (a - b) = \sin a \cos b - \cos a \sin b$ 
+eq 966::  $ \lim_{n \rightarrow \infty} \frac{1}{n} \sum f ( \frac{r}{n} ) = \int_{0}^{1} f ( x ) dx $ 
+eq 967::  $3n-5$ 
+eq 968::  $\frac{(e^{i x} - e^{-i x})}{2} = i \sin(x)$ 
+eq 969::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 970::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 971::  $c_1=a_{11}$ 
+eq 972::  x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a} 
+eq 973::  $a+c=b$ 
+eq 974::  $\gamma = 1 + \frac{1}{n}$ 
+eq 975::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 976::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 977::  $0 \pm 145 - 35$ 
+eq 978::  $\frac{b-a}{n}\leq\alpha$ 
+eq 979::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 980::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 981::  $y(\phi)$ 
+eq 982::  $7 \times 154 \neq -1362$ 
+eq 983::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 984::  $3^{n+1} + 2$ 
+eq 985::  $n^3 = n^{\log_{2}8}$ 
+eq 986::  $b_{n}-a_{n}$ 
+eq 987::  A = \sqrt {a + \frac 1 {\sqrt {a + \frac 1 {\sqrt a}}}} + \sqrt b 
+eq 988::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 989::  \log_{2} 8 = 3 
+eq 990::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 991::  $4, 2, 1$ 
+eq 992::  $(72 \div 151) \div (10 \times 152) \leq 0$ 
+eq 993::  $y_{1} + y_{3} = \sqrt{z_{2}}$ 
+eq 994::  $2^5+2+1$ 
+eq 995::  A = \sqrt {a + \frac 1 {\sqrt {a + \frac 1 {\sqrt a}}}} + \sqrt b 
+eq 996::  $((84 / 113) / 51) - 119 = -118.99$ 
+eq 997::  $\sqrt{2+\sqrt{2}}$ 
+eq 998::  \int_a^b \frac {\sqrt x} 2 d x 
+eq 999::  $3 = \sqrt{6+\sqrt{6+\sqrt{6+\sqrt{6+\ldots}}}}$ 
+eq 1000::  $\sin(- x) = -\sin(x)$ 
+eq 1001::  $e^{-1}$ 
+eq 1002::  $y = z x$ 
+eq 1003::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1004::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 1005::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 1006::  \tan z = \frac{\sin z}{\cos z} 
+eq 1007::  $ac=1$ 
+eq 1008::  $((138 + 42) \div 93) + (73 + 141 + 169) > 346$ 
+eq 1009::  F_{n} = F_{n - 1} + F_{n - 2} 
+eq 1010::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 1011::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1012::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 1013::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 1014::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 1015::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 1016::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 1017::  $ p^{3} - ( x^{2} + x y + y^{2} ) p^{2} + ( x^{3} y + x^{2} y^{2} +x y^{3} ) p - x^{3} y^{3} = 0 $ 
+eq 1018::  $\frac{2}{3}n^3$ 
+eq 1019::  $2^{69}$ 
+eq 1020::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 1021::  $\exists x$ 
+eq 1022::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 1023::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 1024::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 1025::  $126 - 48 = 78$ 
+eq 1026::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 1027::  $76 \pm ((41 + 118) \times 124) \times 130$ 
+eq 1028::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 1029::  \int_a^b \frac {\sqrt x} 2 d x 
+eq 1030::  $e = 2$ 
+eq 1031::  $58 + 4 \geq 61$ 
+eq 1032::  F_{n} = F_{n - 1} + F_{n - 2} 
+eq 1033::  $\gamma_{jk}$ 
+eq 1034::  $172 - 111 - 55 - 187 \neq -83$ 
+eq 1035::  $2^{50}$ 
+eq 1036::  $83 \pm ((179 \div 23) - (149 + 151)) \div 88$ 
+eq 1037::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 1038::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 1039::  $ax + by + cz + d=0$ 
+eq 1040::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 1041::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1042::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 1043::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1044::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 1045::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 1046::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 1047::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 1048::  $186 \pm 6 + 98 + 176 + 92$ 
+eq 1049::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 1050::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 1051::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 1052::  $a_{n}=n^{-\beta}$ 
+eq 1053::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 1054::  $x^5+x+a$ 
+eq 1055::  $x^3 = 18x + 35$ 
+eq 1056::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 1057::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 1058::  $y=x^{n}$ 
+eq 1059::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 1060::  $\sin (nx)$ 
+eq 1061::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 1062::  $0 \pm 52 \times (169 + 196 - 58)$ 
+eq 1063::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 1064::  $y^2=\frac{x^3}{2a-x}$ 
+eq 1065::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 1066::  \sqrt {1 + \sqrt {2 + \sqrt {3 + \sqrt 4}}} 
+eq 1067::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1068::  $(g^{-1})^{ij}$ 
+eq 1069::  $148 - 141 \neq -4$ 
+eq 1070::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 1071::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 1072::  a \left( n \right) = \sum^{n}_{k = 1} \left( - 1 \right)^{n - k} k ! 
+eq 1073::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 1074::  \tan z = \frac{\sin z}{\cos z} 
+eq 1075::  $c = \sqrt{a^2+b^2-2ab\cos\gamma}$ 
+eq 1076::  \sum_{i = 2 n + 3 m}^{1 0} i x 
+eq 1077::  $10^{64}$ 
+eq 1078::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1079::  $192 - 166 \neq 12$ 
+eq 1080::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 1081::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 1082::  $n^{\log_2(3)}$ 
+eq 1083::  \int_a^b \frac {\sqrt x} 2 d x 
+eq 1084::  \frac 2 {\frac {3 m - 2 n \times 9^n - 9^m} {2 n - 1}} 
+eq 1085::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 1086::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 1087::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 1088::  \log_{2} 8 = 3 
+eq 1089::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1090::  $\sum_0^\infty \frac{1}{n^2}$ 
+eq 1091::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 1092::  \left( z^{\frac{n}{2}} + y^{\frac{n}{2}} \right) \left( z^{\frac{n}{2}} - y^{\frac{n}{2}} \right) = x 
+eq 1093::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 1094::  [ b^x \{ ( \frac a b )^x + 1 \} ]^{\frac 1 x} 
+eq 1095::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 1096::  $((31 \div 52) - (21 \div 120)) \times 102 \geq 42$ 
+eq 1097::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 1098::  \int_a^b \frac {\sqrt x} 2 d x 
+eq 1099::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 1100::  x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a} 
+eq 1101::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 1102::  $f+g$ 
+eq 1103::  \log_2 \frac 1 2 + \log_4 \frac 2 4 
+eq 1104::  x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a} 
+eq 1105::  \pi \int_c^d \{ g ( y ) \}^2 d y 
+eq 1106::  $\frac{n(n+1)}{2}+\frac{n(n-1)}{2}$ 
+eq 1107::  x_1 \times x_2 \times x_3 \times x_4 = X 
+eq 1108::  e^{i \pi} + 1 = 0 
+eq 1109::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1110::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 1111::  $40 - (134 - (144 \div 154)) \geq -93$ 
+eq 1112::  $(n-1)2^{n-4}$ 
+eq 1113::  z_1^2 + 1^z - z_2^2 + 2^z 
+eq 1114::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 1115::  e^{i \pi} + 1 = 0 
+eq 1116::  $(2-1)$ 
+eq 1117::  \lim_{x \rightarrow \infty} \int_0^x e^{- y^2} d y = \frac {\sqrt \pi} 2 
+eq 1118::  x_x^x + y_y^y + z_z^z - x - y - z 
+eq 1119::  $1 \pm 20 - 173$ 
+eq 1120::  A = \sqrt{a + \frac{1}{\sqrt{a + \frac{1}{\sqrt{a}}}}} + \sqrt{b} 
+eq 1121::  [ \frac 2 3 x^{\frac 3 2} ]_0^1 
+eq 1122::  e = \sum^{\infty}_{k = 0} \frac{1}{k !} 
+eq 1123::  $b=a^2+c^2$ 
+eq 1124::  \int_{\log 3}^0 \frac 1 {e^t + 1} d t 
+eq 1125::  \sin^{2} \theta + \cos^{2} \theta = 1 
+eq 1126::  x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a} 
+eq 1127::  $x_{(k)}$ 
+eq 1128::  \sum_{i = 2 n + 3 m}^{1 0} i x 
