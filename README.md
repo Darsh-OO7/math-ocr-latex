@@ -45,7 +45,7 @@ This project implements a machine learning pipeline that takes images or InkML t
 Clone the repository:
 
 ```bash
-git clone https://github.com/AbhijeetRathi12/math-ocr-latex.git
+git clone https://github.com/Darsh-OO7/math-ocr-latex.git
 cd math-ocr-latex
 ```
 Install dependencies
